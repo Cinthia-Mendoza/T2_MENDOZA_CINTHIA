@@ -1,0 +1,51 @@
+﻿@{
+    ViewData["Title"] = "Ingram Micro";
+}
+
+<style>
+    .video-card {
+        border-radius: 16px;
+        overflow: hidden;
+        box-shadow: 0 10px 30px rgba(0,0,0,0.15);
+        background-color: #000;
+    }
+
+    .img-card {
+        object-fit: cover;
+        height: 220px;
+        width: 100%;
+        border-radius: 16px;
+        box-shadow: 0 8px 20px rgba(0,0,0,0.05);
+    }
+</style>
+
+<div class="container mt-4">
+    <div class="row g-5 align-items-center bg-white p-5 rounded-4 shadow-sm border">
+        <div class="col-lg-6">
+            <span class="badge bg-primary-subtle text-primary px-3 py-2 rounded-pill fw-bold mb-3">Distribuidor Global</span>
+            <h1 class="display-4 fw-bold text-dark mb-3">Ingram Micro</h1>
+            <h5 class="text-primary fw-semibold mb-4">La Red Logística TI más Grande del Planeta</h5>
+            <p class="text-muted lh-lg" style="text-align: justify;">
+                <strong>Ingram Micro</strong> es la columna vertebral de la distribución tecnológica global. Su infraestructura permite que los productos de gigantes corporativos como Apple, Microsoft o Cisco viajen eficientemente desde las fábricas hasta los integradores en más de 160 países.
+            </p>
+        </div>
+        <div class="col-lg-6">
+            <img src="https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?auto=format&fit=crop&w=600&q=80" alt="Logística Ingram" class="img-card mb-4" />
+
+            <div class="video-card shadow">
+                <video id="videoIngram" autoplay muted controls width="100%" poster="https://images.unsplash.com/photo-1518770660439-4636190af475?auto=format&fit=crop&w=600&q=80">
+                    <source src="https://vjs.zencdn.net/v/oceans.mp4" type="video/mp4">
+                    Tu navegador no soporta este formato de video.
+                </video>
+            </div>
+
+            <script>
+                document.getElementById('videoIngram').addEventListener('timeupdate', function() {
+                    if (this.currentTime >= 5) {
+                        this.pause();
+                    }
+                });
+            </script>
+        </div>
+    </div>
+</div>
